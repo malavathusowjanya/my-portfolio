@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Malavathu Sowjanya — Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#7c3aed',
+            accent: '#06b6d4'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;smooth-font-smoothing:antialiased;background:#ffffff;color:#0f172a;}
+    .lead{color:#475569}
+    .card{background:linear-gradient(180deg,rgba(124,58,237,0.04),rgba(6,182,212,0.02));border:1px solid rgba(15,23,42,0.04);}
+    .fade-up{transform:translateY(12px);opacity:0;transition:all .6s ease-out}
+    .fade-up.in-view{transform:none;opacity:1}
+    .skill-bar{height:10px;background:#e6eef8;border-radius:999px;overflow:hidden}
+    .skill-fill{height:100%;background:linear-gradient(90deg,#7c3aed,#06b6d4);width:0;transition:width 1.2s ease}
+    .container{max-width:1000px;margin:0 auto;padding:0 1rem}
+  </style>
+</head>
+<body class="antialiased">
+
+<nav class="sticky top-0 bg-white/60 backdrop-blur-sm border-b border-gray-200 z-40">
+  <div class="container flex items-center justify-between py-4">
+    <div class="flex items-center gap-3">
+      <div class="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-accent flex items-center justify-center text-white font-bold">MS</div>
+      <a href="#home" class="font-semibold text-gray-800">Malavathu Sowjanya</a>
+    </div>
+    <div class="hidden md:flex gap-6 text-gray-700">
+      <a href="#about" class="hover:text-primary">About</a>
+      <a href="#education" class="hover:text-primary">Education</a>
+      <a href="#skills" class="hover:text-primary">Skills</a>
+      <a href="#projects" class="hover:text-primary">Projects</a>
+      <a href="#experience" class="hover:text-primary">Experience</a>
+      <a href="#contact" class="hover:text-primary">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<header id="home" class="py-12">
+  <div class="container grid md:grid-cols-2 gap-8 items-center">
+    <div class="fade-up" data-anim>
+      <div class="card p-6 rounded-2xl flex items-center gap-5">
+        <img src="profile.jpg" alt="Sowjanya" class="w-28 h-28 rounded-full border-4 border-white shadow"/>
+        <div>
+          <h1 class="text-2xl md:text-3xl font-bold">Hi, I'm <span style="background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;color:transparent">Malavathu Sowjanya</span></h1>
+          <p class="lead mt-1">Aspiring Computer Science Engineer • Full-Stack Web Developer • ML enthusiast</p>
+          <div class="mt-4 flex flex-wrap gap-3">
+            <a href="{resume_name}" download class="px-4 py-2 rounded-full" style="background:linear-gradient(90deg,#7c3aed,#06b6d4);color:white;font-weight:600">Download Resume</a>
+            <a href="https://github.com/malavathusowjanya" class="px-4 py-2 rounded-full border border-gray-200 text-gray-800">GitHub</a>
+            <a href="https://www.linkedin.com/in/malavathu-sowjanya-6455a4254" class="px-4 py-2 rounded-full border border-gray-200 text-gray-800">LinkedIn</a>
+          </div>
+        </div>
+      </div>
+
+      <p class="mt-6 text-gray-600"></p>
+    </div>
+
+    <div class="fade-up" data-anim>
+      <div class="card p-6 rounded-2xl">
+        <h3 class="text-lg font-semibold mb-3">Contact</h3>
+        <p class="text-gray-700"><i class="fas fa-envelope text-primary mr-2"></i> sowjanyamalavathu@gmail.com</p>
+        <p class="text-gray-700"><i class="fas fa-phone text-primary mr-2"></i> +91 8790310764</p>
+        <p class="text-gray-700"><i class="fas fa-map-marker-alt text-primary mr-2"></i> Bhimavaram, Andhra Pradesh</p>
+        <div class="mt-4 flex gap-3">
+          <a href="https://github.com/malavathusowjanya" class="w-10 h-10 rounded-full bg-white border flex items-center justify-center"><i class="fab fa-github"></i></a>
+          <a href="https://www.linkedin.com/in/malavathu-sowjanya-6455a4254" class="w-10 h-10 rounded-full bg-white border flex items-center justify-center"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main class="space-y-12">
+
+  <section id="about" class="py-8">
+    <div class="container grid md:grid-cols-2 gap-8 items-center">
+      <div class="fade-up" data-anim>
+        <h2 class="text-2xl font-bold mb-3">About <span style="background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;color:transparent">Me</span></h2>
+        <p class="text-gray-600">I’m Malavathu Sowjanya, an enthusiastic and passionate learner pursuing Computer Science Engineering at Shri Vishnu Engineering College for Women. I’m a quick learner who enjoys exploring new technologies and continuously improving my skills. I’m deeply interested in solving problems creatively and adapting to new challenges with a positive attitude. My curiosity and determination drive me to keep learning and growing, both personally and professionally. I believe in teamwork, continuous learning, and contributing meaningfully to every project I’m part of.</p>
+      </div>
+      <div class="fade-up card p-6 rounded-2xl" data-anim>
+        <h3 class="font-semibold mb-3">Quick Facts</h3>
+        <ul class="text-gray-700 space-y-2">
+          <li><strong>College:</strong> Shri Vishnu Engineering College for Women</li>
+          <li><strong>Degree:</strong> B.Tech - Computer Science and Engineering</li>
+          <li><strong>Graduation:</strong> Oct 2022 – May 2026 (CGPA: 9.1)</li>
+          <li><strong>Location:</strong> Bhimavaram, India</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="py-8 bg-gray-50">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Education</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Shri Vishnu Engineering College for Women</h4>
+          <p class="text-gray-700">B.Tech - Computer Science and Engineering</p>
+          <p class="text-primary mt-2">Oct 2022 – May 2026 | CGPA: 9.1</p>
+        </div>
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Sri Vagdevi Junior College</h4>
+          <p class="text-gray-700">Intermediate - MPC</p>
+          <p class="text-primary mt-2">Jun 2020 – Apr 2022 | 95.1%</p>
+        </div>
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Sri Chaitanya Techno School</h4>
+          <p class="text-gray-700">Secondary School - 10th</p>
+          <p class="text-primary mt-2">Jun 2019 – Apr 2020 | 95%</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="py-8">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Skills & Tools</h2>
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="fade-up" data-anim>
+          <h3 class="font-semibold mb-3">Technical Skills</h3>
+          <div class="space-y-4">
+            <div>
+              <div class="flex justify-between mb-1"><span>Java</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>HTML / CSS</span><span>90%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="90"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>React</span><span>85%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="85"></div></div>
+            </div>
+            <div>
+              <div class="flex justify-between mb-1"><span>Python / ML</span><span>80%</span></div>
+              <div class="skill-bar"><div class="skill-fill" data-w="80"></div></div>
+            </div>
+          </div>
+        </div>
+        <div class="fade-up" data-anim>
+          <h3 class="font-semibold mb-3">Tools & Technologies</h3>
+          <div class="grid grid-cols-3 gap-3 text-center text-gray-700">
+            <div class="p-3 card rounded-lg"><i class="fab fa-html5 text-2xl mb-2 text-orange-500"></i><div class="text-sm">HTML5</div></div>
+            <div class="p-3 card rounded-lg"><i class="fab fa-css3-alt text-2xl mb-2 text-blue-500"></i><div class="text-sm">CSS3</div></div>
+            <div class="p-3 card rounded-lg"><i class="fab fa-react text-2xl mb-2 text-sky-400"></i><div class="text-sm">React</div></div>
+            <div class="p-3 card rounded-lg"><i class="fab fa-java text-2xl mb-2 text-red-500"></i><div class="text-sm">Java</div></div>
+            <div class="p-3 card rounded-lg"><i class="fas fa-database text-2xl mb-2 text-blue-300"></i><div class="text-sm">MySQL</div></div>
+            <div class="p-3 card rounded-lg"><i class="fab fa-aws text-2xl mb-2 text-yellow-500"></i><div class="text-sm">AWS</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="py-8 bg-gray-50">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Projects</h2>
+      <div class="grid md:grid-cols-3 gap-4">
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Let's Celebrate — Campus Management</h4>
+          <p class="text-gray-700 mt-2">Developed a Python-based booking website to manage campus celebrations efficiently.
+Integrated permission controls to ensure event areas meet cleanliness and maintenance standards.
+Implemented a slot-checking system to streamline event scheduling and approvals.
+Enhanced user experience with clear booking workflows and automated validation.
+Improved overall campus event management and coordination efficiency.</p>
+        </div>
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Machine Learning Framework for Tree Survival Prediction</h4>
+          <p class="text-gray-700 mt-2">Developed a Machine Learning model using Google Colab and a Kaggle dataset.
+Predicted tree survival rates to support reforestation and environmental planning.
+Explored multiple ML algorithms for performance optimization.
+Aligned project goals with SDG 13 (Climate Action) and SDG 15 (Life on Land).
+Contributed to sustainable forestry by enhancing survival forecasting accuracy.</p>
+        </div>
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Budget Buddy — Expense Management</h4>
+          <p class="text-gray-700 mt-2">Built an expense tracking system using PHP and HTML to help users manage finances.
+Enabled users to record and categorize expenses, track income, and analyze spending trends.
+Designed a clear, intuitive interface for efficient budget planning.
+Integrated dynamic dashboards for easy financial monitoring.
+Helps users develop better money management habits.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="py-8">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Experience</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Full Stack Java Development — SkillDzire (May–Jun 2024)</h4>
+          <p class="text-gray-700 mt-2">Practical skills in Java programming and front-end development technologies.</p>
+        </div>
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">Machine Learning Skill Training (Apr–Jun 2024)</h4>
+          <p class="text-gray-700 mt-2">45-hour intensive training covering regression, classification, clustering, preprocessing, and model evaluation using Python.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications" class="py-8 bg-gray-50">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Certifications</h2>
+      <ul class="max-w-2xl mx-auto text-gray-700 list-disc list-inside space-y-2 fade-up" data-anim>
+        <li>Introduction to Machine Learning — Great Learning</li>
+        <li>Machine Learning — NPTEL</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="volunteering" class="py-8">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Volunteering</h2>
+      <div class="grid md:grid-cols-2 gap-4">
+        <div class="card p-4 rounded-lg fade-up" data-anim>
+          <h4 class="font-semibold">TECHNOVA 2K24 — Coordinator</h4>
+          <p class="text-gray-700 mt-2">Assisted in certificate distribution and event coordination.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="achievements" class="py-8 bg-gray-50">
+    <div class="container">
+      <h2 class="text-2xl font-bold text-center mb-6">Achievements</h2>
+      <ul class="max-w-2xl mx-auto text-gray-700 list-disc list-inside space-y-2 fade-up" data-anim>
+        <li>Ideathon 2023 — Proposed the Smart Street Lights idea</li>
+        <li>Code Crafters 2024 — Participated in coding contest</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="contact" class="py-8">
+    <div class="container text-center">
+      <h2 class="text-2xl font-bold mb-4">Get in <span style="background:linear-gradient(90deg,#7c3aed,#06b6d4);-webkit-background-clip:text;color:transparent">Touch</span></h2>
+      <p class="text-gray-700 mb-3">Email: <a href="mailto:sowjanyamalavathu@gmail.com" class="text-primary">sowjanyamalavathu@gmail.com</a> • Phone: <span class="text-primary">+91 8790310764</span></p>
+      <div class="mt-4 flex justify-center gap-4">
+        <a href="https://github.com/malavathusowjanya" class="px-4 py-2 rounded-full border">GitHub</a>
+        <a href="http://linkedin.com/in/malavathu-sowjanya-6455a4254" class="px-4 py-2 rounded-full border">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="py-8 text-center text-gray-500">
+  <div class="container">© 2025 Malavathu Sowjanya — Built professionally</div>
+</footer>
+
+<script>
+// Intersection reveal for fade-up elements
+const io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){
+    if(e.isIntersecting) e.target.classList.add('in-view');
+  });
+},{threshold:0.12});
+document.querySelectorAll('[data-anim]').forEach(function(el){io.observe(el)});
+
+// animate skill bars
+const skillsObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      document.querySelectorAll('.skill-fill').forEach(function(el){
+        const w = el.getAttribute('data-w')||'70';
+        el.style.width = w + '%';
+      });
+      skillsObserver.disconnect();
+    }
+  });
+},{threshold:0.25});
+var skillsSection = document.getElementById('skills');
+if(skillsSection) skillsObserver.observe(skillsSection);
+
+// smooth nav links
+document.querySelectorAll('a[href^="#"]').forEach(function(a){
+  a.addEventListener('click',function(e){e.preventDefault();document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth',block:'start'})});
+});
+</script>
+
+</body>
+</html>
